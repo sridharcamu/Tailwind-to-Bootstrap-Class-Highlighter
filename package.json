@@ -1,0 +1,39 @@
+{
+  "name": "tailwind-to-bootstrap-highlighter",
+  "displayName": "Tailwind to Bootstrap Class Highlighter",
+  "description": "Highlights Tailwind classes and shows Bootstrap equivalents",
+  "version": "1.0.3",
+  "icon": "VsCodeExtLogo.png",
+
+  "publisher": "SridharDev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tailwind-to-bootstrap-highlighter.git"
+  },
+
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onLanguage:html",
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescriptreact"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": []
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.60.0",
+    "@types/node": "^14.x",
+    "typescript": "^4.4.3"
+  }
+}
